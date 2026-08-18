@@ -58,8 +58,8 @@ Below is a list of IoT devices that you can borrow to hack.
 | Smart Home | iSmart Gate Pro Smart Garage Opener                   | 1x&nbsp;Available | [DiVA-20](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-280298)                                                                     |
 | Smart Home | iSmart Gate Wireless Tilt Sensor                      | 1x&nbsp;Available | [DiVA-20](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-280298)                                                                     |
 | Smart Home | tado Smart Radiator Thermostat V3+ Starter Kit        | 1x&nbsp;Available |                                                                                                                                         |
-| Smart Home | Motorola Baby Monitor PIP1510                         | 1x&nbsp;Borrowed  |                                                                                                                                         |
-| Smart Home | Philips Avent Premium Connected Baby Monitor          | 1x&nbsp;Borrowed  |                                                                                                                                         |
+| Smart Home | Motorola Baby Monitor PIP1510                         | 1x&nbsp;Broken    |                                                                                                                                         |
+| Smart Home | Philips Avent Premium Connected Baby Monitor          | 1x&nbsp;Available |                                                                                                                                         |
 | Transport  | AutoPi smart car dongle                               | 6x&nbsp;Available | [DiVA-19](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-254617) [DiVA-20](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-277914) |
 | Transport  | DEFA Smart Alarm System                               | 1x&nbsp;Available |                                                                                                                                         |
 | Transport  | Drone - DJI Mini 2                                    | 1x&nbsp;Borrowed  | [DiVA-20](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-280096) [DiVA-21](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-304342) |
@@ -93,7 +93,7 @@ Below is a list of our available tools, along with information about if they are
 | Hacking Tools | DLink DIR-842 Router                      | 1        | 1x Borrowed                  |
 | Hacking Tools | Flipper Zero                              | 1        | 1x Available                 |
 | Hacking Tools | Flipper Zero WiFi DevBoard                | 1        | 1x Available                 |
-| Hacking Tools | HackRF One                                | 4        | 4x Borrowed                  |
+| Hacking Tools | HackRF One                                | 4        | 1x Available, 3x Borrowed    |
 | Hacking Tools | Hak5 Bash Bunny                           | 1        | 1x Available                 |
 | Hacking Tools | Hak5 Packet Squirrel                      | 2        | 2x Borrowed                  |
 | Hacking Tools | Hak5 Rubber Ducky                         | 1        | 1x Available                 |
