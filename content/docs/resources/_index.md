@@ -26,7 +26,7 @@ Below is a list of IoT devices that you can borrow to hack.
 | Smart Home | D-Link DCS-8515LH                                     | 1x&nbsp;Available |                                                                                                                                         |
 | Smart Home | D-Link DCS-932L                                       | 1x&nbsp;Borrowed  | [DiVA-21](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-306041)                                                                     |
 | Smart Home | Dana Smart Lock V3                                    | 2x&nbsp;Available | [DiVA-21](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-291207)                                                                     |
-| Smart Home | Deltaco SH-DB01                                       | 1x&nbsp;Broken    |                                                                                                                                         |
+| Smart Home | Deltaco SH-DB00                                       | 1x&nbsp;Broken    |                                                                                                                                         |
 | Smart Home | Deltaco SH-IPC02                                      | 1x&nbsp;Available | [DiVA-22](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-318551)                                                                     |
 | Smart Home | Glue Smart Lock                                       | 1x&nbsp;Available | [DiVA-19](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-254962) [DiVA-20](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-279543) |
 | Smart Home | Jisiwei i3 Vacuum Cleaner                             | 1x&nbsp;Available | [DiVA-19](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-254233)                                                                     |
@@ -105,6 +105,7 @@ Below is a list of our available tools, along with information about if they are
 | Hacking Tools | SIM Trace v2                              | 1        | 1x Available                 |
 | Hacking Tools | TP-Link Archer AX23                       | 1        | 1x Borrowed                  |
 | Hacking Tools | Ubertooth One                             | 4        | 4x Borrowed                  |
+| Hacking Tools | SparkFun                                  | 1        | 1x Available                 |
 | Other Devices | ICOPY-X                                   | 1        | 1x Available                 |
 
 ## Hardware
