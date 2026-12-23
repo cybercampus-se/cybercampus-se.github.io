@@ -69,6 +69,6 @@ Defenders and vendors need a clearer understanding of how adversaries compromise
 
 ## 6. References
 
-Curated and kept current in [Awesome LLM Security](https://github.com/beyefendi/awesome-llm-security): [prompt-injection tools](https://github.com/beyefendi/awesome-llm-security#-prompt-injection), [benchmarks](https://github.com/beyefendi/awesome-llm-security#️-benchmarks), [courses](https://github.com/beyefendi/awesome-llm-security#-courses) and [papers](https://github.com/beyefendi/awesome-llm-security/blob/main/papers.md#black-box-attack).
+Curated and kept current in [Awesome LLM Security](https://github.com/beyefendi/awesome-llm-security): [prompt-injection tools](https://github.com/beyefendi/awesome-llm-security#-prompt-injection), [benchmarks](https://github.com/beyefendi/awesome-llm-security#️-benchmarks), [courses](https://github.com/beyefendi/awesome-llm-security#-courses) and [papers](https://github.com/beyefendi/awesome-llm-security/blob/main/papers.md#prompt-injection).
 
 </details>
