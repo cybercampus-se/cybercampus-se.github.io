@@ -69,12 +69,6 @@ Defenders and vendors need a clearer understanding of how adversaries compromise
 
 ## 6. References
 
-- [Awesome LLM Security](https://github.com/beyefendi/awesome-llm-security)
-- Prompt Injection & Jailbreaking [Course](https://www.youtube.com/playlist?list=PLHSZe6NjhTwW1jboW_ccfJpVTMJQvi1zW)
-- [Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection](https://dl.acm.org/doi/abs/10.1145/3605764.3623985)
-- [Prompt Injection attack against LLM-integrated Applications](https://arxiv.org/abs/2306.05499)
-- [From prompt injections to SQL injection attacks: How protected is your LLM-integrated web application?](https://arxiv.org/abs/2308.01990)
-- [JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models](https://arxiv.org/abs/2404.01318)
-- [JailbreakBench](https://jailbreakbench.github.io/)
+Curated and kept current in [Awesome LLM Security](https://github.com/beyefendi/awesome-llm-security): [prompt-injection tools](https://github.com/beyefendi/awesome-llm-security#-prompt-injection), [benchmarks](https://github.com/beyefendi/awesome-llm-security#️-benchmarks), [courses](https://github.com/beyefendi/awesome-llm-security#-courses) and [papers](https://github.com/beyefendi/awesome-llm-security/blob/main/papers.md#black-box-attack).
 
 </details>
